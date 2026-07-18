@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="{%static 'css/index1.css'%}">
+</head>
+<body>
+    <form action=""method="post">
+        {% csrf_token %}
+    <div class="container">
+        <h2>Register Form </h2>
+        <div class="input-box">
+            <label> User name</label>
+            <input type="text" name="fname" placeholder="Enter your full name">
+        </div><br>
+        <div class="input-box">
+            <label>Email</label>
+            <input type="email" name="eid" placeholder="Enter your email">
+        </div><br>
+        <div class="input-box">
+            <label>Phone Number</label>
+            <input type="Number" name="pno" id="" placeholder="Enter phone no">
+        </div><br>
+        <button type="submit">Submit</button>
+    </form>
+    </div>
+</body>
+
+</html>
